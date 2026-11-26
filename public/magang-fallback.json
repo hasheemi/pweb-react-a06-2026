@@ -1,0 +1,110 @@
+[
+  {
+    "id": 9001,
+    "title": "Frontend Engineer Intern",
+    "company_name": "Tokopedia",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta, Indonesia (Hybrid)",
+    "salary": "Rp 5.000.000 - Rp 7.000.000 / bulan",
+    "tags": ["React", "TypeScript", "CSS", "REST API", "Git"]
+  },
+  {
+    "id": 9002,
+    "title": "UI Engineer Intern",
+    "company_name": "Gojek",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta, Indonesia (Onsite)",
+    "salary": "Rp 4.500.000 - Rp 6.500.000 / bulan",
+    "tags": ["React", "JavaScript", "CSS", "Design System", "Figma"]
+  },
+  {
+    "id": 9003,
+    "title": "React Developer Intern",
+    "company_name": "Traveloka",
+    "category": "Software Development",
+    "candidate_required_location": "Remote, Indonesia",
+    "salary": "Rp 6.000.000 / bulan",
+    "tags": ["React", "TypeScript", "Redux", "Tailwind CSS", "Testing"]
+  },
+  {
+    "id": 9004,
+    "title": "Web Developer Intern",
+    "company_name": "Bukalapak",
+    "category": "Software Development",
+    "candidate_required_location": "Bandung, Indonesia (Hybrid)",
+    "salary": "Rp 4.000.000 - Rp 5.500.000 / bulan",
+    "tags": ["JavaScript", "Node.js", "HTML", "CSS", "MySQL"]
+  },
+  {
+    "id": 9005,
+    "title": "Frontend Intern",
+    "company_name": "Shopee",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta, Indonesia (Hybrid)",
+    "salary": "Rp 6.500.000 - Rp 8.000.000 / bulan",
+    "tags": ["React", "TypeScript", "CSS", "Webpack", "Performance"]
+  },
+  {
+    "id": 9006,
+    "title": "Software Engineer Intern",
+    "company_name": "Blibli",
+    "category": "Software Development",
+    "candidate_required_location": "Remote, Indonesia",
+    "salary": "Rp 7.000.000 - Rp 9.000.000 / bulan",
+    "tags": ["React", "TypeScript", "Node.js", "PostgreSQL", "Docker"]
+  },
+  {
+    "id": 9007,
+    "title": "Fullstack Developer Intern",
+    "company_name": "Mekari",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta, Indonesia (Hybrid)",
+    "salary": "Rp 5.500.000 - Rp 7.500.000 / bulan",
+    "tags": ["React", "Node.js", "TypeScript", "MongoDB", "AWS"]
+  },
+  {
+    "id": 9008,
+    "title": "Mobile Frontend Intern",
+    "company_name": "Halodoc",
+    "category": "Software Development",
+    "candidate_required_location": "Remote, Indonesia",
+    "salary": "Rp 5.000.000 - Rp 6.000.000 / bulan",
+    "tags": ["React Native", "JavaScript", "TypeScript", "REST API"]
+  },
+  {
+    "id": 9009,
+    "title": "Product Engineer Intern",
+    "company_name": "Ruangguru",
+    "category": "Software Development",
+    "candidate_required_location": "Jakarta, Indonesia (Onsite)",
+    "salary": "Rp 4.500.000 - Rp 6.000.000 / bulan",
+    "tags": ["React", "TypeScript", "CSS", "GraphQL", "Git"]
+  },
+  {
+    "id": 9010,
+    "title": "QA Automation Intern",
+    "company_name": "Kredivo",
+    "category": "Software Development",
+    "candidate_required_location": "Remote, Indonesia",
+    "salary": "Rp 4.000.000 - Rp 5.000.000 / bulan",
+    "tags": ["JavaScript", "Playwright", "Testing", "CI/CD"]
+  },
+  {
+    "id": 9011,
+    "title": "Data Engineer Intern",
+    "company_name": "Sirclo",
+    "category": "Software Development",
+    "candidate_required_location": "Tangerang, Indonesia (Hybrid)",
+    "salary": "Rp 5.000.000 - Rp 7.000.000 / bulan",
+    "tags": ["Python", "SQL", "Airflow", "PostgreSQL"]
+  },
+  {
+    "id": 9012,
+    "title": "DevOps Intern",
+    "company_name": "Grab",
+    "category": "Software Development",
+    "candidate_required_location": "Remote, Indonesia",
+    "salary": "Rp 6.000.000 - Rp 8.000.000 / bulan",
+    "tags": ["Linux", "Docker", "Kubernetes", "CI/CD", "Bash"]
+  }
+]
