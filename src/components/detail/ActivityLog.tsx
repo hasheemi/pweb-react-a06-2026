@@ -30,9 +30,9 @@ export function ActivityLog({ logs, onAdd }: ActivityLogProps) {
   };
 
   return (
-    <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+    <section className="border border-slate-200 bg-white p-6 shadow-sm">
       <div className="flex items-center gap-2">
-        <span className="grid size-8 place-items-center rounded-lg bg-slate-100 text-slate-600">
+        <span className="grid size-8 place-items-center bg-slate-100 text-slate-600">
           <NotebookPen className="size-4" />
         </span>
         <div>
@@ -51,7 +51,7 @@ export function ActivityLog({ logs, onAdd }: ActivityLogProps) {
             value={message}
             onChange={(event) => setMessage(event.target.value)}
             placeholder="Tulis catatan follow up…"
-            className="h-10 w-full rounded-xl border border-slate-300 bg-white px-3 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-500/20"
+            className="h-10 w-full border border-slate-300 bg-white px-3 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-500/20"
           />
         </div>
         <Button type="submit" aria-label="Simpan catatan" leftIcon={<Send className="size-4" />}>
@@ -60,7 +60,7 @@ export function ActivityLog({ logs, onAdd }: ActivityLogProps) {
       </form>
 
       {sortedLogs.length === 0 ? (
-        <p className="mt-4 rounded-xl border border-dashed border-slate-200 px-3 py-4 text-center text-xs text-slate-400">
+        <p className="mt-4 border border-dashed border-slate-200 px-3 py-4 text-center text-xs text-slate-400">
           Belum ada aktivitas.
         </p>
       ) : (
@@ -70,7 +70,7 @@ export function ActivityLog({ logs, onAdd }: ActivityLogProps) {
               {index < sortedLogs.length - 1 ? (
                 <span className="absolute left-[5px] top-3 h-full w-px bg-slate-200" />
               ) : null}
-              <span className="absolute left-0 top-1.5 size-2.5 rounded-full bg-orange-400 ring-4 ring-orange-100" />
+              <span className="absolute left-0 top-1.5 size-2.5 bg-orange-400 ring-4 ring-orange-100" />
               <p className="text-xs leading-relaxed text-slate-700">{log.message}</p>
               <time className="mt-0.5 block text-[10px] font-medium text-slate-400">
                 {formatDateTime(log.timestamp)}

@@ -16,11 +16,11 @@ export interface ApplicationTableProps {
 }
 
 const AVATAR_TONES = [
-  'from-orange-400 to-rose-500',
-  'from-sky-400 to-indigo-500',
-  'from-emerald-400 to-teal-500',
-  'from-amber-400 to-orange-500',
-  'from-violet-400 to-fuchsia-500',
+  'bg-orange-500',
+  'bg-sky-600',
+  'bg-emerald-600',
+  'bg-amber-600',
+  'bg-violet-600',
 ];
 
 function toneFor(name: string): string {
@@ -59,10 +59,10 @@ function ChecklistProgress({ app }: { app: Application }) {
           {percent}%
         </span>
       </div>
-      <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
+      <div className="mt-1 h-1.5 w-full overflow-hidden bg-slate-100">
         <div
           className={cn(
-            'h-full rounded-full transition-all',
+            'h-full transition-all',
             percent === 100 && total > 0 ? 'bg-emerald-500' : 'bg-orange-500',
           )}
           style={{ width: `${percent}%` }}
@@ -75,7 +75,7 @@ function ChecklistProgress({ app }: { app: Application }) {
 function GhostingTag({ app }: { app: Application }) {
   if (!isGhostingRisk(app)) return null;
   return (
-    <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-700 ring-1 ring-inset ring-rose-200">
+    <span className="mt-1 inline-flex items-center gap-1 bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-700 ring-1 ring-inset ring-rose-200">
       Rawan ghosting
     </span>
   );
@@ -121,18 +121,18 @@ export function ApplicationTable({
   return (
     <>
       {/* Desktop table */}
-      <div className="hidden overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm md:block">
+      <div className="hidden overflow-hidden border border-slate-200 bg-white shadow-sm md:block">
         <div className="overflow-x-auto">
           <table className="w-full min-w-[860px] text-left text-sm">
             <thead>
               <tr className="border-b border-slate-200 bg-slate-50 text-[10px] font-bold uppercase tracking-wider text-slate-500">
-                <th className="px-4 py-3">Company</th>
-                <th className="px-4 py-3">Role</th>
-                <th className="px-4 py-3">Work Mode</th>
-                <th className="px-4 py-3">Status</th>
-                <th className="px-4 py-3">Skill Match</th>
-                <th className="px-4 py-3">Checklist</th>
-                <th className="px-4 py-3 text-right">Aksi</th>
+                <th className="px-5 py-4">Company</th>
+                <th className="px-5 py-4">Role</th>
+                <th className="px-5 py-4">Work Mode</th>
+                <th className="px-5 py-4">Status</th>
+                <th className="px-5 py-4">Skill Match</th>
+                <th className="px-5 py-4">Checklist</th>
+                <th className="px-5 py-4 text-right">Aksi</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
@@ -142,11 +142,11 @@ export function ApplicationTable({
 
                 return (
                   <tr key={app.id} className="group transition-colors hover:bg-orange-50/30">
-                    <td className="px-4 py-3">
+                    <td className="px-5 py-4">
                       <div className="flex items-center gap-2.5">
                         <span
                           className={cn(
-                            'grid size-9 shrink-0 place-items-center rounded-lg bg-linear-to-br text-[11px] font-black text-white',
+                            'grid size-9 shrink-0 place-items-center rounded-full text-[11px] font-black text-white',
                             toneFor(app.company),
                           )}
                           aria-hidden="true"
@@ -167,7 +167,7 @@ export function ApplicationTable({
                       </div>
                     </td>
 
-                    <td className="max-w-[220px] px-4 py-3">
+                    <td className="max-w-[220px] px-5 py-4">
                       <Link
                         to={`/applications/${app.id}`}
                         className="block truncate font-medium text-slate-800 hover:text-orange-600"
@@ -181,29 +181,29 @@ export function ApplicationTable({
                       </p>
                     </td>
 
-                    <td className="px-4 py-3">
+                    <td className="px-5 py-4">
                       <span className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600">
                         <ModeIcon className="size-3.5 text-slate-400" />
                         {app.workMode}
                       </span>
                     </td>
 
-                    <td className="px-4 py-3">
+                    <td className="px-5 py-4">
                       <StatusBadge status={app.status} />
                       <div>
                         <GhostingTag app={app} />
                       </div>
                     </td>
 
-                    <td className="px-4 py-3">
+                    <td className="px-5 py-4">
                       <MatchBadge score={match} />
                     </td>
 
-                    <td className="px-4 py-3">
+                    <td className="px-5 py-4">
                       <ChecklistProgress app={app} />
                     </td>
 
-                    <td className="px-4 py-3">
+                    <td className="px-5 py-4">
                       <Actions
                         app={app}
                         onDelete={onDelete}
@@ -226,12 +226,12 @@ export function ApplicationTable({
           const match = calcSkillMatch(app.requiredSkills, skills);
 
           return (
-            <article key={app.id} className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+            <article key={app.id} className="border border-slate-200 bg-white p-5 shadow-sm">
               <div className="flex items-start justify-between gap-3">
                 <div className="flex min-w-0 items-center gap-2.5">
                   <span
                     className={cn(
-                      'grid size-9 shrink-0 place-items-center rounded-lg bg-linear-to-br text-[11px] font-black text-white',
+                      'grid size-9 shrink-0 place-items-center rounded-full text-[11px] font-black text-white',
                       toneFor(app.company),
                     )}
                     aria-hidden="true"
@@ -259,7 +259,7 @@ export function ApplicationTable({
                 <GhostingTag app={app} />
               </div>
 
-              <div className="mt-3 grid grid-cols-2 gap-2 rounded-xl bg-slate-50 p-2.5 text-[11px]">
+              <div className="mt-3 grid grid-cols-2 gap-2 bg-slate-50 p-2.5 text-[11px]">
                 <span className="inline-flex items-center gap-1.5 text-slate-600">
                   <ModeIcon className="size-3.5 text-slate-400" />
                   {app.workMode}

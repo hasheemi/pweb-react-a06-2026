@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 
 export function NotFoundPage() {
   return (
-    <div className="mx-auto max-w-lg rounded-2xl border border-slate-200 bg-white p-10 text-center shadow-sm">
-      <span className="mx-auto grid size-14 place-items-center rounded-2xl bg-orange-100 text-orange-500">
+    <div className="mx-auto max-w-lg border border-slate-200 bg-white p-10 text-center shadow-sm">
+      <span className="mx-auto grid size-14 place-items-center bg-orange-100 text-orange-500">
         <Compass className="size-7" />
       </span>
       <p className="mt-4 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-400">
@@ -17,7 +17,7 @@ export function NotFoundPage() {
       </p>
       <Link
         to="/"
-        className="mt-5 inline-flex items-center gap-2 rounded-xl bg-orange-500 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-600"
+        className="mt-5 inline-flex items-center gap-2 bg-orange-500 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-600"
       >
         <ArrowLeft className="size-4" />
         Kembali ke Overview

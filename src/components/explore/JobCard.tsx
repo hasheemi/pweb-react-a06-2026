@@ -12,11 +12,11 @@ export interface JobCardProps {
 }
 
 const AVATAR_TONES = [
-  'from-orange-400 to-rose-500',
-  'from-sky-400 to-indigo-500',
-  'from-emerald-400 to-teal-500',
-  'from-amber-400 to-orange-500',
-  'from-violet-400 to-fuchsia-500',
+  'bg-orange-500',
+  'bg-sky-600',
+  'bg-emerald-600',
+  'bg-amber-600',
+  'bg-violet-600',
 ];
 
 function toneFor(name: string): string {
@@ -39,11 +39,11 @@ export function JobCard({ job, match, saved, onSave }: JobCardProps) {
   const remaining = job.tags.length - visibleTags.length;
 
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md">
+    <article className="flex h-full flex-col border border-slate-200 bg-white p-5 shadow-sm transition-all hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md">
       <div className="flex items-start gap-3">
         <span
           className={cn(
-            'grid size-11 shrink-0 place-items-center rounded-xl bg-linear-to-br text-sm font-black text-white shadow-sm',
+            'grid size-11 shrink-0 place-items-center rounded-full text-sm font-black text-white shadow-sm',
             toneFor(job.company_name),
           )}
           aria-hidden="true"
@@ -77,13 +77,13 @@ export function JobCard({ job, match, saved, onSave }: JobCardProps) {
         {visibleTags.map((tag) => (
           <span
             key={tag}
-            className="rounded-md bg-slate-50 px-2 py-0.5 text-[10px] font-semibold text-slate-500 ring-1 ring-inset ring-slate-200"
+            className="bg-slate-50 px-2 py-0.5 text-[10px] font-semibold text-slate-500 ring-1 ring-inset ring-slate-200"
           >
             {tag}
           </span>
         ))}
         {remaining > 0 ? (
-          <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-500">
+          <span className="bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-500">
             +{remaining}
           </span>
         ) : null}

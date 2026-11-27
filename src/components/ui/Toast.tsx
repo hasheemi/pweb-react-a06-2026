@@ -39,11 +39,11 @@ export function Toast({
       role="status"
       aria-live="polite"
       className={cn(
-        'fixed bottom-4 right-4 z-[70] flex w-[calc(100%-2rem)] max-w-sm items-center gap-3 rounded-xl border px-4 py-3 text-sm text-white shadow-2xl animate-toast-in sm:bottom-6 sm:right-6',
+        'fixed bottom-4 right-4 z-[70] flex w-[calc(100%-2rem)] max-w-sm items-center gap-3 border px-5 py-4 text-sm text-white shadow-2xl animate-toast-in sm:bottom-6 sm:right-6',
         TONE_STYLES[tone],
       )}
     >
-      <span className="grid size-8 shrink-0 place-items-center rounded-full bg-white/10">
+      <span className="grid size-8 shrink-0 place-items-center bg-white/10">
         {tone === 'success' ? (
           <CheckCircle2 className="size-4 text-emerald-400" />
         ) : (
@@ -57,7 +57,7 @@ export function Toast({
         <button
           type="button"
           onClick={onAction}
-          className="shrink-0 rounded-lg bg-orange-500 px-3 py-1.5 text-xs font-bold text-white transition-colors hover:bg-orange-600"
+          className="shrink-0 bg-orange-500 px-3 py-1.5 text-xs font-bold text-white transition-colors hover:bg-orange-600"
         >
           {actionLabel}
         </button>
@@ -68,7 +68,7 @@ export function Toast({
           type="button"
           onClick={onClose}
           aria-label="Tutup notifikasi"
-          className="shrink-0 rounded-md p-1 text-slate-400 transition-colors hover:bg-white/10 hover:text-white"
+          className="shrink-0 p-1 text-slate-400 transition-colors hover:bg-white/10 hover:text-white"
         >
           <X className="size-4" />
         </button>

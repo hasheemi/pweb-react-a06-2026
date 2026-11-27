@@ -30,7 +30,7 @@ export function IconButton({
       aria-label={label}
       title={label}
       className={cn(
-        'inline-grid size-9 shrink-0 place-items-center rounded-full transition-colors',
+        'inline-grid size-9 shrink-0 place-items-center transition-colors',
         'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500',
         'disabled:pointer-events-none disabled:opacity-40',
         VARIANTS[variant],

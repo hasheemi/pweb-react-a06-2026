@@ -42,7 +42,7 @@ export function Button({
     <button
       type={type}
       className={cn(
-        'inline-flex select-none items-center justify-center whitespace-nowrap rounded-xl font-semibold transition-colors',
+        'inline-flex select-none items-center justify-center whitespace-nowrap font-semibold transition-colors',
         'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500',
         'disabled:pointer-events-none disabled:opacity-50',
         VARIANTS[variant],

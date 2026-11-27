@@ -93,7 +93,7 @@ export function WarRoomPage() {
   };
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-6">
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-orange-500">
@@ -127,8 +127,8 @@ export function WarRoomPage() {
       />
 
       {applications.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
-          <span className="mx-auto grid size-12 place-items-center rounded-full bg-orange-100 text-orange-500">
+        <div className="border border-dashed border-slate-300 bg-white p-10 text-center">
+          <span className="mx-auto grid size-12 place-items-center bg-orange-100 text-orange-500">
             <Briefcase className="size-6" />
           </span>
           <h3 className="mt-3 text-sm font-bold text-slate-900">Belum ada lamaran</h3>
@@ -140,8 +140,8 @@ export function WarRoomPage() {
           </Button>
         </div>
       ) : visibleApps.length === 0 ? (
-        <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center shadow-sm">
-          <span className="mx-auto grid size-12 place-items-center rounded-full bg-slate-100 text-slate-400">
+        <div className="border border-slate-200 bg-white p-10 text-center shadow-sm">
+          <span className="mx-auto grid size-12 place-items-center bg-slate-100 text-slate-400">
             <SearchX className="size-6" />
           </span>
           <h3 className="mt-3 text-sm font-bold text-slate-900">Tidak ada lamaran yang cocok</h3>

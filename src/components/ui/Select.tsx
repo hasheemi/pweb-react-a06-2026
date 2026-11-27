@@ -36,7 +36,7 @@ export function Select({
           id={selectId}
           aria-invalid={error ? true : undefined}
           className={cn(
-            'h-10 w-full appearance-none rounded-xl border bg-white px-3 pr-9 text-sm text-slate-900',
+            'h-10 w-full appearance-none border bg-white px-3 pr-9 text-sm text-slate-900',
             'transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500/30',
             error
               ? 'border-red-400 focus:border-red-500'

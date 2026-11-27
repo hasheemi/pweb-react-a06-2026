@@ -38,7 +38,7 @@ export function OfferComparatorPage() {
   const right = scores.find((score) => score.app.id === effectiveRightId);
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-6">
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-orange-500">
@@ -57,8 +57,8 @@ export function OfferComparatorPage() {
       </header>
 
       {offers.length < 2 || !left || !right ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
-          <span className="mx-auto grid size-12 place-items-center rounded-full bg-amber-100 text-amber-600">
+        <div className="border border-dashed border-slate-300 bg-white p-10 text-center">
+          <span className="mx-auto grid size-12 place-items-center bg-amber-100 text-amber-600">
             <Trophy className="size-6" />
           </span>
           <h2 className="mt-3 text-sm font-bold text-slate-900">Butuh minimal 2 offer</h2>
@@ -72,8 +72,8 @@ export function OfferComparatorPage() {
         </div>
       ) : (
         <>
-          <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] lg:items-end">
-            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] lg:items-end">
+            <div className="border border-slate-200 bg-white p-5 shadow-sm">
               <Select
                 label="Offer A"
                 value={effectiveLeftId}
@@ -85,7 +85,7 @@ export function OfferComparatorPage() {
                     value={score.app.id}
                     disabled={score.app.id === effectiveRightId}
                   >
-                    {score.app.company} — {score.app.role}
+                    {score.app.company} · {score.app.role}
                   </option>
                 ))}
               </Select>
@@ -96,12 +96,12 @@ export function OfferComparatorPage() {
             </div>
 
             <div className="hidden justify-center pb-4 lg:flex">
-              <span className="grid size-10 place-items-center rounded-full bg-slate-900 text-white shadow-lg">
+              <span className="grid size-10 place-items-center bg-slate-900 text-white shadow-lg">
                 <Scale className="size-5" />
               </span>
             </div>
 
-            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+            <div className="border border-slate-200 bg-white p-5 shadow-sm">
               <Select
                 label="Offer B"
                 value={effectiveRightId}
@@ -113,7 +113,7 @@ export function OfferComparatorPage() {
                     value={score.app.id}
                     disabled={score.app.id === effectiveLeftId}
                   >
-                    {score.app.company} — {score.app.role}
+                    {score.app.company} · {score.app.role}
                   </option>
                 ))}
               </Select>
@@ -137,7 +137,7 @@ export function OfferComparatorPage() {
             }
           />
 
-          <div className="rounded-2xl border border-orange-100 bg-orange-50/60 p-4">
+          <div className="border border-orange-100 bg-orange-50/60 p-5">
             <p className="text-xs font-bold text-orange-900">Cara baca skor</p>
             <p className="mt-1 text-xs leading-relaxed text-orange-800">
               Salary dinormalisasi terhadap offer dengan gaji tertinggi, lalu bobot 50%. Work mode

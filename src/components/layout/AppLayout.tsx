@@ -23,7 +23,7 @@ export function AppLayout() {
         <Topbar onOpenSidebar={() => setSidebarOpen(true)} />
         <ConflictBanner />
 
-        <main className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
+        <main className="mx-auto w-full max-w-7xl px-5 py-8 sm:px-8 sm:py-10 lg:px-10">
           <Outlet />
         </main>
       </div>

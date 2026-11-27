@@ -36,12 +36,12 @@ export function StatusBadge({
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide ring-1 ring-inset',
+        'inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide ring-1 ring-inset',
         STATUS_STYLES[status],
         className,
       )}
     >
-      {withDot ? <span className={cn('size-1.5 rounded-full', STATUS_DOT[status])} /> : null}
+      {withDot ? <span className={cn('size-1.5', STATUS_DOT[status])} /> : null}
       {STATUS_LABELS[status]}
     </span>
   );
@@ -51,7 +51,7 @@ export function MatchBadge({ score, className }: { score: number; className?: st
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-1 rounded-full px-2 py-1 text-xs font-bold ring-1 ring-inset',
+        'inline-flex items-center gap-1 px-2 py-1 text-xs font-bold ring-1 ring-inset',
         MATCH_TONE_CLASS[matchTone(score)],
         className,
       )}
@@ -85,7 +85,7 @@ export function Badge({
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold ring-1 ring-inset',
+        'inline-flex items-center gap-1 px-2.5 py-1 text-[11px] font-semibold ring-1 ring-inset',
         TONES[tone],
         className,
       )}

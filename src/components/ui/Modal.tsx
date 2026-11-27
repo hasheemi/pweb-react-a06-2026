@@ -52,7 +52,7 @@ export function Modal({
 
   return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center overflow-y-auto bg-slate-950/50 p-0 backdrop-blur-sm animate-fade-in sm:items-center sm:p-6"
+      className="fixed inset-0 z-50 flex items-end justify-center overflow-y-auto bg-slate-950/50 p-0 backdrop-blur-sm animate-fade-in sm:items-center sm:p-7"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
@@ -63,11 +63,11 @@ export function Modal({
         aria-modal="true"
         aria-labelledby="modal-title"
         className={cn(
-          'relative flex max-h-[92svh] w-full flex-col rounded-t-3xl bg-white shadow-2xl animate-slide-up sm:rounded-2xl',
+          'relative flex max-h-[92svh] w-full flex-col bg-white shadow-2xl animate-slide-up',
           SIZES[size],
         )}
       >
-        <div className="flex items-start justify-between gap-4 border-b border-slate-200 px-5 py-4 sm:px-6">
+        <div className="flex items-start justify-between gap-4 border-b border-slate-200 px-6 py-5 sm:px-7">
           <div>
             <h2 id="modal-title" className="text-lg font-bold text-slate-900">
               {title}
@@ -79,10 +79,10 @@ export function Modal({
           </IconButton>
         </div>
 
-        <div className="min-h-0 flex-1 overflow-y-auto px-5 py-5 sm:px-6">{children}</div>
+        <div className="min-h-0 flex-1 overflow-y-auto px-6 py-6 sm:px-7">{children}</div>
 
         {footer ? (
-          <div className="flex flex-col-reverse gap-2 border-t border-slate-200 px-5 py-4 sm:flex-row sm:justify-end sm:px-6">
+          <div className="flex flex-col-reverse gap-2 border-t border-slate-200 px-6 py-5 sm:flex-row sm:justify-end sm:px-6">
             {footer}
           </div>
         ) : null}

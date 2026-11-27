@@ -39,7 +39,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
           aria-invalid={error ? true : undefined}
           aria-describedby={describedBy}
           className={cn(
-            'h-10 w-full rounded-xl border bg-white px-3 text-sm text-slate-900 placeholder:text-slate-400',
+            'h-10 w-full border bg-white px-3 text-sm text-slate-900 placeholder:text-slate-400',
             'transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500/30',
             leftIcon ? 'pl-9' : undefined,
             error

@@ -22,7 +22,7 @@ export function daysBetween(isoA: string, isoB: string): number {
 
 /** Format tanggal panjang: 24 Nov 2026. */
 export function formatDate(value?: string): string {
-  if (!value) return '—';
+  if (!value) return '-';
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
   return new Intl.DateTimeFormat('id-ID', {
@@ -34,7 +34,7 @@ export function formatDate(value?: string): string {
 
 /** Format tanggal + jam: 24 Nov 2026, 10.30. */
 export function formatDateTime(value?: string): string {
-  if (!value) return '—';
+  if (!value) return '-';
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
   return new Intl.DateTimeFormat('id-ID', {
@@ -47,7 +47,7 @@ export function formatDateTime(value?: string): string {
 }
 
 export function formatRupiah(value?: number): string {
-  if (value === undefined || Number.isNaN(value)) return '—';
+  if (value === undefined || Number.isNaN(value)) return '-';
   return new Intl.NumberFormat('id-ID', {
     style: 'currency',
     currency: 'IDR',
@@ -58,7 +58,7 @@ export function formatRupiah(value?: number): string {
 /** Waktu relatif singkat: "baru saja", "3 hari lalu". */
 export function timeAgo(iso: string, now: number = Date.now()): string {
   const timestamp = new Date(iso).getTime();
-  if (Number.isNaN(timestamp)) return '—';
+  if (Number.isNaN(timestamp)) return '-';
   const diff = now - timestamp;
   if (diff < 0) return 'akan datang';
   const minutes = Math.floor(diff / 60000);

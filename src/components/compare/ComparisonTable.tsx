@@ -38,8 +38,8 @@ export function ComparisonTable({ left, right, recommendedId, tie }: ComparisonT
     },
     {
       label: 'Skill Wajib',
-      left: left.app.requiredSkills.join(', ') || '—',
-      right: right.app.requiredSkills.join(', ') || '—',
+      left: left.app.requiredSkills.join(', ') || '-',
+      right: right.app.requiredSkills.join(', ') || '-',
     },
     {
       label: 'Skor Akhir',
@@ -50,18 +50,18 @@ export function ComparisonTable({ left, right, recommendedId, tie }: ComparisonT
   ];
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+    <div className="overflow-hidden border border-slate-200 bg-white shadow-sm">
       <div className="overflow-x-auto">
         <table className="w-full min-w-[600px] text-sm">
           <thead>
             <tr className="border-b border-slate-200 bg-slate-50">
-              <th className="w-[28%] px-4 py-3 text-left text-[10px] font-bold uppercase tracking-wider text-slate-500">
+              <th className="w-[28%] px-5 py-4 text-left text-[10px] font-bold uppercase tracking-wider text-slate-500">
                 Kriteria
               </th>
 
               <th
                 className={cn(
-                  'px-4 py-3 text-left align-top transition-colors',
+                  'px-5 py-4 text-left align-top transition-colors',
                   leftBest && 'bg-emerald-50',
                 )}
               >
@@ -71,7 +71,7 @@ export function ComparisonTable({ left, right, recommendedId, tie }: ComparisonT
                 <p className="mt-0.5 text-sm font-bold text-slate-900">{left.app.company}</p>
                 <p className="text-[11px] font-medium text-slate-500">{left.app.role}</p>
                 {leftBest ? (
-                  <span className="mt-1.5 inline-flex rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-bold text-white">
+                  <span className="mt-1.5 inline-flex bg-emerald-600 px-2 py-0.5 text-[10px] font-bold text-white">
                     Rekomendasi Terbaik
                   </span>
                 ) : null}
@@ -79,7 +79,7 @@ export function ComparisonTable({ left, right, recommendedId, tie }: ComparisonT
 
               <th
                 className={cn(
-                  'px-4 py-3 text-left align-top transition-colors',
+                  'px-5 py-4 text-left align-top transition-colors',
                   rightBest && 'bg-emerald-50',
                 )}
               >
@@ -89,7 +89,7 @@ export function ComparisonTable({ left, right, recommendedId, tie }: ComparisonT
                 <p className="mt-0.5 text-sm font-bold text-slate-900">{right.app.company}</p>
                 <p className="text-[11px] font-medium text-slate-500">{right.app.role}</p>
                 {rightBest ? (
-                  <span className="mt-1.5 inline-flex rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-bold text-white">
+                  <span className="mt-1.5 inline-flex bg-emerald-600 px-2 py-0.5 text-[10px] font-bold text-white">
                     Rekomendasi Terbaik
                   </span>
                 ) : null}
@@ -100,10 +100,10 @@ export function ComparisonTable({ left, right, recommendedId, tie }: ComparisonT
           <tbody className="divide-y divide-slate-100">
             {rows.map((row) => (
               <tr key={row.label} className={cn(row.emphasis && 'bg-slate-50/60')}>
-                <td className="px-4 py-3 text-xs font-semibold text-slate-500">{row.label}</td>
+                <td className="px-5 py-4 text-xs font-semibold text-slate-500">{row.label}</td>
                 <td
                   className={cn(
-                    'px-4 py-3 text-sm text-slate-700',
+                    'px-5 py-4 text-sm text-slate-700',
                     row.emphasis && 'font-bold text-slate-900',
                     leftBest && 'bg-emerald-50/50',
                   )}
@@ -112,7 +112,7 @@ export function ComparisonTable({ left, right, recommendedId, tie }: ComparisonT
                 </td>
                 <td
                   className={cn(
-                    'px-4 py-3 text-sm text-slate-700',
+                    'px-5 py-4 text-sm text-slate-700',
                     row.emphasis && 'font-bold text-slate-900',
                     rightBest && 'bg-emerald-50/50',
                   )}
@@ -125,7 +125,7 @@ export function ComparisonTable({ left, right, recommendedId, tie }: ComparisonT
         </table>
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 px-4 py-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 px-5 py-4">
         <p className="text-[11px] leading-relaxed text-slate-500">
           Skor = 50% salary ternormalisasi + 25% work mode (Remote 100 / Hybrid 75 / Onsite 50) +
           25% skill match.

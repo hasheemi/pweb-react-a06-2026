@@ -17,17 +17,17 @@ export function ConflictBanner() {
   return (
     <div
       role="alert"
-      className="border-b border-amber-200 bg-amber-50/90 px-4 py-3 sm:px-6 lg:px-8"
+      className="border-b border-amber-200 bg-amber-50/90 px-5 py-5 sm:px-8 lg:px-10"
     >
       <div className="mx-auto flex w-full max-w-7xl items-start gap-3">
-        <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-full bg-amber-100 text-amber-600">
+        <span className="mt-0.5 grid size-8 shrink-0 place-items-center bg-amber-100 text-amber-600">
           <AlertTriangle className="size-4" />
         </span>
 
         <div className="min-w-0 flex-1">
           <p className="text-sm font-bold text-amber-900">
             Jadwal Interview Bentrok
-            <span className="ml-2 rounded-full bg-amber-200/70 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-800">
+            <span className="ml-2 bg-amber-200/70 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-800">
               {conflicts.length} pasang
             </span>
           </p>
@@ -49,7 +49,7 @@ export function ConflictBanner() {
                   {conflictLabel(conflict.b)}
                 </Link>
                 <span className="ml-1 font-medium text-amber-700">
-                  — selisih {conflict.diffMinutes} menit
+                  · selisih {conflict.diffMinutes} menit
                 </span>
               </li>
             ))}

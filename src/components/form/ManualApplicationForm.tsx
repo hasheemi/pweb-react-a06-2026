@@ -175,8 +175,8 @@ export function ManualApplicationForm({ open, onClose }: ManualApplicationFormPr
         </>
       }
     >
-      <form id={FORM_ID} onSubmit={handleSubmit} className="space-y-4" noValidate>
-        <div className="grid gap-4 sm:grid-cols-2">
+      <form id={FORM_ID} onSubmit={handleSubmit} className="space-y-5" noValidate>
+        <div className="grid gap-5 sm:grid-cols-2">
           <Input
             ref={companyRef}
             label="Perusahaan"
@@ -198,7 +198,7 @@ export function ManualApplicationForm({ open, onClose }: ManualApplicationFormPr
           />
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="grid gap-5 sm:grid-cols-2">
           <Select
             label="Work Mode"
             value={form.workMode}
@@ -228,7 +228,7 @@ export function ManualApplicationForm({ open, onClose }: ManualApplicationFormPr
         />
 
         {form.status === 'APPLIED' ? (
-          <div className="grid gap-4 rounded-xl border border-orange-100 bg-orange-50/50 p-3 sm:grid-cols-2">
+          <div className="grid gap-5 border border-orange-100 bg-orange-50/50 p-4 sm:grid-cols-2">
             <Input
               ref={cvRef}
               label="Versi CV"
@@ -249,7 +249,7 @@ export function ManualApplicationForm({ open, onClose }: ManualApplicationFormPr
             />
           </div>
         ) : (
-          <p className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-xs leading-relaxed text-slate-500">
+          <p className="border border-slate-200 bg-slate-50 px-3 py-2.5 text-xs leading-relaxed text-slate-500">
             Status Wishlist tidak memerlukan CV & tanggal melamar. Kamu bisa melengkapinya saat
             pindah ke Applied di halaman detail.
           </p>

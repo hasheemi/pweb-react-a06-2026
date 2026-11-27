@@ -46,5 +46,5 @@ export function findConflicts(
 }
 
 export function conflictLabel(app: Application): string {
-  return `${app.role} — ${app.company}`;
+  return `${app.role} · ${app.company}`;
 }

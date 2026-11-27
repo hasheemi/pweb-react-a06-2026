@@ -32,13 +32,13 @@ export function StatCard({
   return (
     <div
       className={cn(
-        'rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-shadow hover:shadow-md sm:p-5',
+        ' border border-slate-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md sm:p-6',
         className,
       )}
     >
       <div className="flex items-start justify-between gap-3">
         <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">{label}</p>
-        <span className={cn('grid size-9 shrink-0 place-items-center rounded-xl', TONE_ICON[tone])}>
+        <span className={cn('grid size-9 shrink-0 place-items-center', TONE_ICON[tone])}>
           {icon}
         </span>
       </div>

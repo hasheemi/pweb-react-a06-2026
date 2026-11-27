@@ -38,7 +38,7 @@ export function FilterBar({
   onReset,
 }: FilterBarProps) {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+    <div className="border border-slate-200 bg-white p-5 shadow-sm">
       <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center">
         <Input
           value={search}
@@ -80,7 +80,7 @@ export function FilterBar({
           onClick={() => onGhostingChange(!ghostingOnly)}
           aria-pressed={ghostingOnly}
           className={cn(
-            'inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-xl border px-3 text-xs font-bold transition-colors',
+            'inline-flex h-10 shrink-0 items-center justify-center gap-2 border px-3 text-xs font-bold transition-colors',
             ghostingOnly
               ? 'border-rose-200 bg-rose-100 text-rose-700'
               : 'border-slate-300 bg-white text-slate-600 hover:bg-slate-50',
@@ -90,7 +90,7 @@ export function FilterBar({
           Rawan Ghosting
           <span
             className={cn(
-              'rounded-full px-1.5 py-0.5 text-[10px] font-bold',
+              ' px-1.5 py-0.5 text-[10px] font-bold',
               ghostingOnly ? 'bg-rose-200 text-rose-800' : 'bg-slate-100 text-slate-500',
             )}
           >
@@ -107,7 +107,7 @@ export function FilterBar({
         <button
           type="button"
           onClick={onReset}
-          className="inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-semibold text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-800"
+          className="inline-flex items-center gap-1 px-1.5 py-0.5 font-semibold text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-800"
         >
           <RotateCcw className="size-3.5" />
           Reset filter

@@ -75,10 +75,10 @@ export function InterviewTimer() {
   const finished = secondsLeft === 0;
 
   return (
-    <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+    <section className="border border-slate-200 bg-white p-6 shadow-sm">
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <span className="grid size-8 place-items-center rounded-lg bg-amber-100 text-amber-600">
+          <span className="grid size-8 place-items-center bg-amber-100 text-amber-600">
             <Timer className="size-4" />
           </span>
           <div>
@@ -86,12 +86,12 @@ export function InterviewTimer() {
             <p className="text-[11px] text-slate-500">120 detik per pertanyaan.</p>
           </div>
         </div>
-        <span className="rounded-full bg-slate-100 px-2 py-1 text-[10px] font-bold text-slate-600">
+        <span className="bg-slate-100 px-2 py-1 text-[10px] font-bold text-slate-600">
           {questionIndex + 1}/{QUESTIONS.length}
         </span>
       </div>
 
-      <div className="mt-4 rounded-xl bg-slate-900 p-4 text-center">
+      <div className="mt-4 bg-slate-900 p-5 text-center">
         <p
           className={cn(
             'font-mono text-4xl font-bold tabular-nums tracking-tight',
@@ -101,10 +101,10 @@ export function InterviewTimer() {
         >
           {formatClock(secondsLeft)}
         </p>
-        <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
+        <div className="mt-3 h-1.5 w-full overflow-hidden bg-white/10">
           <div
             className={cn(
-              'h-full rounded-full transition-all duration-500',
+              'h-full transition-all duration-500',
               finished ? 'bg-rose-500' : urgent ? 'bg-amber-400' : 'bg-orange-500',
             )}
             style={{ width: `${percent}%` }}
@@ -112,7 +112,7 @@ export function InterviewTimer() {
         </div>
       </div>
 
-      <p className="mt-4 min-h-16 rounded-xl bg-slate-50 p-3 text-sm font-medium leading-relaxed text-slate-700">
+      <p className="mt-4 min-h-16 bg-slate-50 p-4 text-sm font-medium leading-relaxed text-slate-700">
         {question}
       </p>
 

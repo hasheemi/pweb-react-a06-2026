@@ -44,12 +44,12 @@ export function Topbar({ onOpenSidebar }: TopbarProps) {
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
-      <div className="flex h-16 items-center gap-2 px-3 sm:gap-3 sm:px-5">
+      <div className="flex h-[4.5rem] items-center gap-3 px-4 sm:px-8">
         <button
           type="button"
           onClick={onOpenSidebar}
           aria-label="Buka sidebar"
-          className="grid size-9 shrink-0 place-items-center rounded-xl text-slate-600 transition-colors hover:bg-slate-100 lg:hidden"
+          className="grid size-9 shrink-0 place-items-center text-slate-600 transition-colors hover:bg-slate-100 lg:hidden"
         >
           <Menu className="size-5" />
         </button>
@@ -64,9 +64,9 @@ export function Topbar({ onOpenSidebar }: TopbarProps) {
               type="search"
               placeholder="Cari lamaran, perusahaan, atau skill…"
               aria-label="Pencarian global"
-              className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-12 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-orange-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-orange-500/20"
+              className="h-11 w-full border border-slate-200 bg-slate-50 pl-10 pr-12 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-orange-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-orange-500/20"
             />
-            <kbd className="pointer-events-none absolute right-2.5 top-1/2 hidden -translate-y-1/2 rounded-md border border-slate-200 bg-white px-1.5 py-0.5 font-sans text-[10px] font-semibold text-slate-400 sm:block">
+            <kbd className="pointer-events-none absolute right-2.5 top-1/2 hidden -translate-y-1/2 border border-slate-200 bg-white px-1.5 py-0.5 font-sans text-[10px] font-semibold text-slate-400 sm:block">
               /
             </kbd>
           </div>
